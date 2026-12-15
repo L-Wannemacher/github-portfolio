@@ -1,1 +1,37 @@
 # github-portfolio
+# Liam Wannemacher — Online Portfolio
+
+A personal portfolio for showcasing my web development and software projects.
+
+## Featured Projects
+
+### Liam's Swords
+A multi-page website exploring sword history across ancient, medieval, and modern eras.
+
+- **Technologies:** HTML, CSS
+- **Features:** Responsive navigation, historical timelines, media pages
+- **Source:** [View project](./liams-swords)
+
+### Ordo — Event Planner
+A presentation for an event-planning application developed as a final project.
+
+- **Technologies:** Product design, presentation planning
+- **Project overview:** [View presentation](./ordo-event-planner-app/Final-Project-Power-Point.pdf)
+
+## Skills
+
+- HTML
+- CSS
+- Git and GitHub
+- Basic JavaScript
+- Responsive Web Design
+- Version control
+
+## About Me
+
+I am a student and aspiring developer interested in creating useful, engaging digital experiences. This repository contains my portfolio and selected projects.
+
+## Contact
+
+- GitHub: [LiamDoesGithub](https://github.com/LiamDoesGithub)
+- Email: [liamwannemacher@gmail.com](mailto:liamwannemacher@gmail.com)
