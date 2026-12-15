@@ -16,7 +16,7 @@ A multi-page website exploring sword history across ancient, medieval, and moder
 A presentation for an event-planning application developed as a final project.
 
 - **Technologies:** Product design, presentation planning
-- **Project overview:** [View presentation](./ordo-event-planner-app/Final-Project-Power-Point.pdf)
+- **Project overview:** [View presentation](./ordo-event-planner-app/Final%20Project%20Power%20Point.pdf)
 
 ## Skills
 
